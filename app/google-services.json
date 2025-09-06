@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "359716886751",
+    "project_id": "galeribununuksahid",
+    "storage_bucket": "galeribununuksahid.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359716886751:android:f0b541eae2cb7fa307716a",
+        "android_client_info": {
+          "package_name": "com.example.galeribununuksahid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo_ddjmzrws5b0WHkL7PVQ1cNeaJU_P3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
