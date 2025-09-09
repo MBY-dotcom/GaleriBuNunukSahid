@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Nama baju (diisi dari Intent) -->
+        <TextView
+            android:id="@+id/txtNamaBaju"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nama Baju"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <!-- Nama pemesan -->
+        <EditText
+            android:id="@+id/inputNamaPemesan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_nama_pemesan"
+            android:inputType="textPersonName" />
+
+        <!-- Tanggal sewa (pakai DatePicker via code) -->
+        <EditText
+            android:id="@+id/inputTanggal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_tanggal_sewa"
+            android:focusable="false"
+            android:clickable="true" />
+
+        <!-- Durasi sewa (hari) -->
+        <EditText
+            android:id="@+id/inputDurasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_durasi"
+            android:inputType="number" />
+
+        <!-- Catatan / nomor hp (opsional) -->
+        <EditText
+            android:id="@+id/inputKontak"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_kontak"
+            android:inputType="phone" />
+
+        <!-- Tombol simpan -->
+        <Button
+            android:id="@+id/btnBooking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_booking"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>

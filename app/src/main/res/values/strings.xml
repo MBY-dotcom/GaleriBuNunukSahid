@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">GaleriBuNunukSahid</string>
+    <string name="hint_nama_baju">Masukkan nama baju</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_load">Muat Data</string>
+    <string name="status_ready">Status: Siap</string>
+    <string name="status_saved">✅ Berhasil simpan: %1$s</string>
+    <string name="hint_nama_pemesan">Masukkan nama pemesan</string>
+    <string name="hint_tanggal_sewa">Pilih tanggal sewa</string>
+    <string name="hint_durasi">Durasi sewa (hari)</string>
+    <string name="hint_kontak">No. HP / kontak (opsional)</string>
+    <string name="btn_booking">Simpan Pemesanan</string>
+    <string name="booking_for">Booking untuk: %1$s</string>
+
 </resources>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
@@ -10,31 +9,36 @@
         android:id="@+id/inputText"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Masukkan nama baju"
-        android:minHeight="48dp"
-        android:textColorHint="#8D6E63"
-        android:autofillHints=""
-        tools:ignore="VisualLintTextFieldSize" />
+        android:hint="@string/hint_nama_baju"
+        android:inputType="text"
+        android:minHeight="48dp" />
 
     <Button
         android:id="@+id/btnSave"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Simpan ke Firestore"
-        tools:ignore="VisualLintButtonSize" />
+        android:text="@string/btn_save" />
 
     <Button
         android:id="@+id/btnLoad"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Muat Data dari Firestore"
-        tools:ignore="VisualLintButtonSize" />
+        android:text="@string/btn_load" />
 
+    <!-- TextView untuk menampilkan status / pesan -->
     <TextView
         android:id="@+id/txtResult"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hasil akan tampil di sini"
-        android:paddingTop="20dp" />
+        android:text="@string/status_ready"
+        android:paddingTop="12dp"
+        android:paddingBottom="8dp"/>
+
+    <!-- RecyclerView untuk menampilkan daftar baju -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewBaju"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
 
 </LinearLayout>
